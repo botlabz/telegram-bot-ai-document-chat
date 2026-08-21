@@ -1,6 +1,6 @@
-# AI Document Chat 🤖
+# Telegram Bot: AI Document Chat — Free & Open Source 🤖
 
-Create a private AI chatbot from an uploaded document or URL and ask questions about it through Telegram.
+**AI Document Chat** is a free, open-source Telegram bot that builds a private AI chatbot from any document or URL. Self-host it for free on Cloudflare Workers — full source code included (MIT).
 
 > 🪪 **License:** MIT — free for personal and commercial use.
 
@@ -131,6 +131,21 @@ telegram-bot-ai-document-chat/
 ## 🆓 Free & open source
 
 This project is released under the **MIT License** — free for personal and commercial use.
+
+---
+
+## 🤖 More free Telegram bots
+
+Part of a free, open-source Telegram bot collection by [botlabz](https://github.com/botlabz):
+
+- [AI Code Fixer](https://github.com/botlabz/telegram-bot-ai-code-fixer)
+- [AI Content Generator](https://github.com/botlabz/telegram-bot-ai-content-generator)
+- [AI File Analyzer](https://github.com/botlabz/telegram-bot-ai-file-analyzer)
+- [AI GitHub Tracker](https://github.com/botlabz/telegram-bot-ai-github-tracker)
+- [AI News Digest](https://github.com/botlabz/telegram-bot-ai-news-digest)
+- [AI Price Tracker](https://github.com/botlabz/telegram-bot-ai-price-tracker)
+
+Browse all bots in the [tele-bot](https://github.com/botlabz/tele-bot) org.
 
 ---
 
